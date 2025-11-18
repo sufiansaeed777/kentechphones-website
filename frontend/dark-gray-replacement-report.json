@@ -1,0 +1,118 @@
+{
+  "date": "2025-11-03T02:58:57.477Z",
+  "oldColors": [
+    "#333333",
+    "#333"
+  ],
+  "newColor": "#6c757d",
+  "summary": {
+    "totalFiles": 26,
+    "totalChanges": 296
+  },
+  "files": [
+    {
+      "file": "src/App.css",
+      "changes": 1
+    },
+    {
+      "file": "src/components/CartModal.js",
+      "changes": 7
+    },
+    {
+      "file": "src/components/FloatingWidgets.js",
+      "changes": 2
+    },
+    {
+      "file": "src/components/Navbar.js",
+      "changes": 5
+    },
+    {
+      "file": "src/components/RepairsModal.js",
+      "changes": 3
+    },
+    {
+      "file": "src/index.css",
+      "changes": 43
+    },
+    {
+      "file": "src/pages/About.js",
+      "changes": 7
+    },
+    {
+      "file": "src/pages/Booking.js",
+      "changes": 11
+    },
+    {
+      "file": "src/pages/Cart.js",
+      "changes": 1
+    },
+    {
+      "file": "src/pages/Complain.js",
+      "changes": 3
+    },
+    {
+      "file": "src/pages/ConsoleModels.js",
+      "changes": 15
+    },
+    {
+      "file": "src/pages/ConsoleSelection.js",
+      "changes": 8
+    },
+    {
+      "file": "src/pages/Contact.js",
+      "changes": 5
+    },
+    {
+      "file": "src/pages/Home.js",
+      "changes": 2
+    },
+    {
+      "file": "src/pages/LaptopSelection.js",
+      "changes": 12
+    },
+    {
+      "file": "src/pages/Location.js",
+      "changes": 6
+    },
+    {
+      "file": "src/pages/Payment.js",
+      "changes": 15
+    },
+    {
+      "file": "src/pages/PhoneModels.js",
+      "changes": 15
+    },
+    {
+      "file": "src/pages/PhoneSelection.js",
+      "changes": 3
+    },
+    {
+      "file": "src/pages/TabletModel.js",
+      "changes": 15
+    },
+    {
+      "file": "src/pages/TabletSelection.js",
+      "changes": 3
+    },
+    {
+      "file": "src/pages/Warranty.js",
+      "changes": 1
+    },
+    {
+      "file": "src/pages/WatchModels.js",
+      "changes": 15
+    },
+    {
+      "file": "src/pages/WatchSelection.js",
+      "changes": 3
+    },
+    {
+      "file": "src/pages/admin/components/RepairForm.js",
+      "changes": 3
+    },
+    {
+      "file": "src/styles/admin.css",
+      "changes": 92
+    }
+  ]
+}

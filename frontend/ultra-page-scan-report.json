@@ -1,0 +1,116 @@
+{
+  "scanDate": "2025-11-03T02:48:04.857Z",
+  "totalFiles": 4,
+  "filesScanned": 4,
+  "filesWithIssues": 0,
+  "cleanFiles": 4,
+  "totalBlackColors": 0,
+  "totalOldBranding": 0,
+  "totalHardcodedContact": 8,
+  "files": [
+    {
+      "file": "Home.js",
+      "totalLines": 271,
+      "fileSize": "9.42 KB",
+      "blackColors": [],
+      "oldBranding": [],
+      "settingsUsage": {
+        "useSettingsHook": 2,
+        "settingsReferences": 13,
+        "contextImport": true
+      },
+      "hardcodedContact": [],
+      "inlineStyles": 25,
+      "status": "CLEAN"
+    },
+    {
+      "file": "About.js",
+      "totalLines": 217,
+      "fileSize": "6.59 KB",
+      "blackColors": [],
+      "oldBranding": [],
+      "settingsUsage": {
+        "useSettingsHook": 2,
+        "settingsReferences": 12,
+        "contextImport": true
+      },
+      "hardcodedContact": [
+        {
+          "line": 127,
+          "match": "24-25 New Rd",
+          "context": "Founded in <strong style={{ color: '#333333' }}>2023</strong> and based at 24-25 New Rd,"
+        }
+      ],
+      "inlineStyles": 24,
+      "status": "CLEAN"
+    },
+    {
+      "file": "Contact.js",
+      "totalLines": 190,
+      "fileSize": "9.67 KB",
+      "blackColors": [],
+      "oldBranding": [],
+      "settingsUsage": {
+        "useSettingsHook": 2,
+        "settingsReferences": 4,
+        "contextImport": true
+      },
+      "hardcodedContact": [
+        {
+          "line": 155,
+          "match": "01474247707",
+          "context": "<div style={infoRowStyle}><dt style={infoRowStyle.dt}>Phone:</dt><dd style={infoRowStyle.dd}>0147424..."
+        },
+        {
+          "line": 156,
+          "match": "support@kentechphonesandrepairs.co.uk",
+          "context": "<div style={infoRowStyle}><dt style={infoRowStyle.dt}>Email:</dt><dd style={infoRowStyle.dd}>support..."
+        },
+        {
+          "line": 157,
+          "match": "24-25 New Rd",
+          "context": "<div style={infoRowStyle}><dt style={infoRowStyle.dt}>Address:</dt><dd style={infoRowStyle.dd}>24-25..."
+        }
+      ],
+      "inlineStyles": 1,
+      "status": "CLEAN"
+    },
+    {
+      "file": "Location.js",
+      "totalLines": 133,
+      "fileSize": "5.40 KB",
+      "blackColors": [],
+      "oldBranding": [],
+      "settingsUsage": {
+        "useSettingsHook": 0,
+        "settingsReferences": 0,
+        "contextImport": false
+      },
+      "hardcodedContact": [
+        {
+          "line": 65,
+          "match": "01474247707",
+          "context": "01474247707\" style={linkStyle}>"
+        },
+        {
+          "line": 66,
+          "match": "01474247707",
+          "context": "01474247707</a>"
+        },
+        {
+          "line": 12,
+          "match": "24-25 New Rd",
+          "context": "const addressQuery = encodeURIComponent(\"Kentech Phones, 24-25 New Rd, Gravesend DA11 0AA\");"
+        },
+        {
+          "line": 57,
+          "match": "24-25 New Rd",
+          "context": "24-25 New Rd,<br />"
+        }
+      ],
+      "inlineStyles": 6,
+      "status": "CLEAN"
+    }
+  ],
+  "status": "CLEAN"
+}

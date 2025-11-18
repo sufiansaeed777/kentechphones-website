@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Motorola Phones</title>
+</head>
+<body>
+    <h1>Motorola Phones Debug</h1>
+    <div id="status">Loading...</div>
+    <div id="results"></div>
+    
+    <script>
+        async function debugMotorola() {
+            const statusEl = document.getElementById('status');
+            const resultsEl = document.getElementById('results');
+            
+            try {
+                // Test API
+                statusEl.textContent = 'Fetching from API...';
+                const response = await fetch('/api/phones');
+                const phones = await response.json();
+                
+                // Filter Motorola phones
+                const motorolaPhones = phones.filter(p => p.brand === 'Motorola');
+                
+                // Display results
+                resultsEl.innerHTML = `
+                    <h2>API Results</h2>
+                    <p>Total phones: ${phones.length}</p>
+                    <p>Motorola phones: ${motorolaPhones.length}</p>
+                    
+                    <h3>First 10 Motorola Phones:</h3>
+                    <ul>
+                        ${motorolaPhones.slice(0, 10).map(phone => `
+                            <li>
+                                <strong>${phone.model}</strong><br>
+                                ID: ${phone._id}<br>
+                                Image: ${phone.image || 'NO IMAGE'}<br>
+                                ${phone.image ? `<img src="${phone.image}" width="100" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                                <span style="display:none; color:red;">Image failed to load</span>` : ''}
+                            </li>
+                        `).join('')}
+                    </ul>
+                    
+                    <h3>Raw Data (first phone):</h3>
+                    <pre>${JSON.stringify(motorolaPhones[0], null, 2)}</pre>
+                `;
+                
+                statusEl.textContent = 'Debug complete!';
+                
+            } catch (error) {
+                statusEl.textContent = 'Error occurred!';
+                resultsEl.innerHTML = `<pre style="color: red;">${error.toString()}\n${error.stack}</pre>`;
+            }
+        }
+        
+        // Run debug on page load
+        debugMotorola();
+    </script>
+</body>
+</html>

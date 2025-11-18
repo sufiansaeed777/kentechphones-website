@@ -1,0 +1,430 @@
+{
+  "scanDate": "2025-11-03T02:42:55.730Z",
+  "summary": {
+    "totalFiles": 59,
+    "filesWithCSS": 41,
+    "filesWithIssues": 0,
+    "cleanFiles": 41,
+    "totalInlineStyles": 213,
+    "totalStyleObjects": 63,
+    "totalTemplateLiterals": 52,
+    "totalStyleTags": 2,
+    "totalCSSInJS": 0,
+    "blackColorsFound": 0,
+    "oldBrandingFound": 0,
+    "status": "CLEAN"
+  },
+  "filesWithIssues": [],
+  "cleanFiles": [
+    {
+      "file": "src/components/AnimatedBackground.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/AnimatedBackgroundContact.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/AnimatedCursor.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 0,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/CancelModal.js",
+      "cssPatterns": {
+        "inlineStyles": 4,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/CartIcon.js",
+      "cssPatterns": {
+        "inlineStyles": 2,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/CartModal.js",
+      "cssPatterns": {
+        "inlineStyles": 6,
+        "styleObjects": 8,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/CreditCardModal.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/CustomCursor.js",
+      "cssPatterns": {
+        "inlineStyles": 4,
+        "styleObjects": 0,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/FloatingWidgets.js",
+      "cssPatterns": {
+        "inlineStyles": 3,
+        "styleObjects": 3,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/Footer.js",
+      "cssPatterns": {
+        "inlineStyles": 23,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/MobileMenuAnimation.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/Navbar.js",
+      "cssPatterns": {
+        "inlineStyles": 7,
+        "styleObjects": 0,
+        "templateLiterals": 3,
+        "styleTags": 1,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/RepairsModal.js",
+      "cssPatterns": {
+        "inlineStyles": 14,
+        "styleObjects": 0,
+        "templateLiterals": 8,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/SparklingStars.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 0,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/StripeModal.js",
+      "cssPatterns": {
+        "inlineStyles": 2,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/SuccessModal.js",
+      "cssPatterns": {
+        "inlineStyles": 4,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/components/UnifiedStripeModal.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 1,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/About.js",
+      "cssPatterns": {
+        "inlineStyles": 19,
+        "styleObjects": 0,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Booking.js",
+      "cssPatterns": {
+        "inlineStyles": 15,
+        "styleObjects": 10,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Cart.js",
+      "cssPatterns": {
+        "inlineStyles": 7,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Complain.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 0,
+        "templateLiterals": 1,
+        "styleTags": 1,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/ConsoleModels.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 0,
+        "templateLiterals": 7,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/ConsoleSelection.js",
+      "cssPatterns": {
+        "inlineStyles": 7,
+        "styleObjects": 5,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Contact.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 6,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Home.js",
+      "cssPatterns": {
+        "inlineStyles": 23,
+        "styleObjects": 0,
+        "templateLiterals": 2,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/LaptopSelection.js",
+      "cssPatterns": {
+        "inlineStyles": 9,
+        "styleObjects": 4,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Location.js",
+      "cssPatterns": {
+        "inlineStyles": 6,
+        "styleObjects": 8,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Payment.js",
+      "cssPatterns": {
+        "inlineStyles": 18,
+        "styleObjects": 1,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/PhoneModels.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 0,
+        "templateLiterals": 7,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/PhoneSelection.js",
+      "cssPatterns": {
+        "inlineStyles": 7,
+        "styleObjects": 5,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/TabletModel.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 0,
+        "templateLiterals": 7,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/TabletSelection.js",
+      "cssPatterns": {
+        "inlineStyles": 7,
+        "styleObjects": 5,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/Warranty.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 1,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/WatchModels.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 0,
+        "templateLiterals": 7,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/WatchSelection.js",
+      "cssPatterns": {
+        "inlineStyles": 7,
+        "styleObjects": 5,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/admin/AdminAnalytics.js",
+      "cssPatterns": {
+        "inlineStyles": 0,
+        "styleObjects": 0,
+        "templateLiterals": 1,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/admin/AdminDevices.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 1,
+        "templateLiterals": 2,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/admin/AdminMediaSettings.js",
+      "cssPatterns": {
+        "inlineStyles": 5,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/admin/components/AdminSidebar.js",
+      "cssPatterns": {
+        "inlineStyles": 2,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/admin/components/DeviceForm.js",
+      "cssPatterns": {
+        "inlineStyles": 1,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    },
+    {
+      "file": "src/pages/admin/components/RepairForm.js",
+      "cssPatterns": {
+        "inlineStyles": 3,
+        "styleObjects": 0,
+        "templateLiterals": 0,
+        "styleTags": 0,
+        "cssInJS": 0
+      }
+    }
+  ]
+}
